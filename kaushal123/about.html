@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About - My HTML Blog</title>
+</head>
+<body>
+  <header>
+    <h1>About This Blog</h1>
+    <nav>
+      <a href="index.html">Home</a> | 
+      <a href="about.html">About</a> | 
+      <a href="blog.html">Blog</a> | 
+      <a href="gallery.html">Gallery</a> | 
+      <a href="contact.html">Contact</a> | 
+      <a href="extras.html">Extras</a>
+    </nav>
+    <hr>
+  </header>
+  <h1> HTML : Hyper Text Markup Language</h1>
+  <p>HTML stands for HyperText Markup Language. It is the standard language used to create and structure the content of a webpage.</p>
+  <h3>1. Install Visual Studio Code</h3>
+<p>This is a free piece of software from Microsoft that you will use to write your code.</p>
+<p>
+  <a href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer">
+    https://code.visualstudio.com/
+  </a>
+</p>
+
+<h3>2. Install Visual Studio Code Extensions</h3>
+<ul>
+  <li>
+    <a href="https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server" target="_blank" rel="noopener noreferrer">
+      Live Preview
+    </a>
+  </li>
+  <li>
+    <a href="https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode" target="_blank" rel="noopener noreferrer">
+      Prettier
+    </a>
+  </li>
+  <li>Live Server</li>
+</ul>
+
+
+  <section id="all-html-elements">
+
+  <h1>Complete Guide to HTML Elements</h1>
+
+  <h2>1. Headings (&lt;h1&gt; to &lt;h6&gt;)</h2>
+  <p>Used to define headings or titles. They create a hierarchy from most important (<code>&lt;h1&gt;</code>) to least important (<code>&lt;h6&gt;</code>).</p>
+  <p>Example:</p>
+  <pre>
+&lt;h1&gt;Main Title&lt;/h1&gt;
+&lt;h2&gt;Section Title&lt;/h2&gt;
+&lt;h3&gt;Subsection Title&lt;/h3&gt;
+  </pre>
+
+  <h2>2. Paragraph (&lt;p&gt;)</h2>
+  <p>Used for blocks of text or paragraphs.</p>
+  <pre>
+&lt;p&gt;This is a paragraph of text.&lt;/p&gt;
+  </pre>
+
+  <h2>3. Line Break (&lt;br&gt;)</h2>
+  <p>Inserts a line break, starting text on the next line without a new paragraph.</p>
+  <pre>
+&lt;p&gt;First Line&lt;br&gt;Second Line&lt;/p&gt;
+  </pre>
+
+  <h2>4. Horizontal Rule (&lt;hr&gt;)</h2>
+  <p>Creates a horizontal line to separate content or sections.</p>
+  <pre>
+&lt;hr /&gt;
+  </pre>
+
+  <h2>5. Anchor (&lt;a&gt;)</h2>
+  <p>Creates hyperlinks to other pages or locations.</p>
+  <pre>
+&lt;a href="https://www.example.com" target="_blank"&gt;Visit Example&lt;/a&gt;
+  </pre>
+  <p><code>href</code> is the URL, and <code>target="_blank"</code> opens the link in a new tab.</p>
+
+  <h2>6. Image (&lt;img&gt;)</h2>
+  <p>Embeds an image.</p>
+  <pre>
+&lt;img src="image.jpg" alt="Description of image" width="300" height="200" /&gt;
+  </pre>
+  <p><code>src</code> is the image path or URL, <code>alt</code> provides accessibility text.</p>
+
+  <h2>7. Lists</h2>
+
+  <h3>Unordered List (&lt;ul&gt;)</h3>
+  <p>Creates a bulleted list.</p>
+  <pre>
+&lt;ul&gt;
+  &lt;li&gt;Item 1&lt;/li&gt;
+  &lt;li&gt;Item 2&lt;/li&gt;
+&lt;/ul&gt;
+  </pre>
+
+  <h3>Ordered List (&lt;ol&gt;)</h3>
+  <p>Creates a numbered list.</p>
+  <pre>
+&lt;ol&gt;
+  &lt;li&gt;First step&lt;/li&gt;
+  &lt;li&gt;Second step&lt;/li&gt;
+&lt;/ol&gt;
+  </pre>
+
+  <h2>8. Division (&lt;div&gt;)</h2>
+  <p>A container element used to group other elements together, useful for layout and styling.</p>
+  <pre>
+&lt;div&gt;
+  &lt;p&gt;Some content here.&lt;/p&gt;
+&lt;/div&gt;
+  </pre>
+
+  <h2>9. Span (&lt;span&gt;)</h2>
+  <p>Inline container for text, used for styling parts of text inside a paragraph or other elements.</p>
+  <pre>
+&lt;p&gt;This is &lt;span style="color:red;"&gt;red&lt;/span&gt; text.&lt;/p&gt;
+  </pre>
+
+  <h2>10. Strong and Emphasis (&lt;strong&gt;, &lt;em&gt;)</h2>
+  <p><code>&lt;strong&gt;</code> makes text bold and indicates strong importance.<br>
+  <code>&lt;em&gt;</code> italicizes text and indicates emphasis.</p>
+  <pre>
+&lt;p&gt;This is &lt;strong&gt;important&lt;/strong&gt; text.&lt;/p&gt;
+&lt;p&gt;This is &lt;em&gt;emphasized&lt;/em&gt; text.&lt;/p&gt;
+  </pre>
+
+  <h2>11. Comments (&lt;!-- --&gt;)</h2>
+  <p>Used to add notes or comments in HTML which are not displayed on the webpage.</p>
+  <pre>
+&lt;!-- This is a comment --&gt;
+  </pre>
+
+  <h2>12. Forms (&lt;form&gt;)</h2>
+  <p>Used to collect user input.</p>
+  <pre>
+&lt;form action="/submit" method="post"&gt;
+  &lt;label for="name"&gt;Name:&lt;/label&gt;
+  &lt;input type="text" id="name" name="name" /&gt;
+  &lt;input type="submit" value="Submit" /&gt;
+&lt;/form&gt;
+  </pre>
+
+  <h2>13. Input (&lt;input&gt;)</h2>
+  <p>Used within forms to create interactive fields like text boxes, checkboxes, radio buttons, etc.</p>
+  <pre>
+&lt;input type="text" name="username" placeholder="Enter username" /&gt;
+  </pre>
+
+  <h2>14. Table (&lt;table&gt;, &lt;tr&gt;, &lt;td&gt;, &lt;th&gt;)</h2>
+  <p>Used to display tabular data.</p>
+  <pre>
+&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Age&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;John&lt;/td&gt;
+    &lt;td&gt;25&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+  </pre>
+
+  <h2>15. Semantic Elements</h2>
+  <p>These tags describe the meaning of the content, making the page more accessible and SEO-friendly.</p>
+
+  <ul>
+    <li><strong>&lt;header&gt;</strong> - Defines the header section.</li>
+    <li><strong>&lt;nav&gt;</strong> - Defines navigation links.</li>
+    <li><strong>&lt;main&gt;</strong> - Main content of the page.</li>
+    <li><strong>&lt;section&gt;</strong> - Defines a section in a document.</li>
+    <li><strong>&lt;article&gt;</strong> - Defines an article or independent content.</li>
+    <li><strong>&lt;aside&gt;</strong> - Defines content aside from the main content (sidebar).</li>
+    <li><strong>&lt;footer&gt;</strong> - Defines the footer of a page or section.</li>
+  </ul>
+
+  <h2>16. Metadata Elements (&lt;head&gt;, &lt;title&gt;, &lt;meta&gt;)</h2>
+  <p>These elements go inside the <code>&lt;head&gt;</code> section and provide information about the webpage.</p>
+  <pre>
+&lt;head&gt;
+  &lt;title&gt;Page Title&lt;/title&gt;
+  &lt;meta charset="UTF-8" /&gt;
+  &lt;meta name="description" content="A brief description of the page" /&gt;
+&lt;/head&gt;
+  </pre>
+
+  <h2>Summary</h2>
+  <p>HTML elements form the backbone of any webpage. Learning to use them correctly allows you to build well-structured, accessible, and beautiful websites. Remember to use semantic elements wherever possible to make your code more meaningful and easier to maintain.</p>
+
+</section>

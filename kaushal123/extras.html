@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Extras - My HTML Blog</title>
+</head>
+<body>
+  <header>
+    <h1>Extras</h1>
+    <nav>
+      <a href="index.html">Home</a> | 
+      <a href="about.html">About</a> | 
+      <a href="blog.html">Blog</a> | 
+      <a href="gallery.html">Gallery</a> | 
+      <a href="contact.html">Contact</a> | 
+      <a href="extras.html">Extras</a>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+   <h1>📑 Forms in HTML</h1>
+<p>Forms HTML ka ek important part hain jisse hum user se input lete hain aur server ko bhejte hain. 
+Example: login form, signup form, search box, survey form etc.</p>
+
+<hr>
+
+<h2>🔹 Basic Form Structure</h2>
+<pre>
+&lt;form action="#" method="post"&gt;
+  ...input fields...
+&lt;/form&gt;
+</pre>
+
+<p><strong>action</strong> = data kahan bhejna hai <br>
+<strong>method</strong> = data bhejne ka tarika (GET ya POST)</p>
+
+<hr>
+
+<h2>🔹 Example 1: Simple Text Inputs</h2>
+<pre>
+&lt;form&gt;
+  First Name: &lt;input type="text" name="fname"&gt;&lt;br&gt;&lt;br&gt;
+  Last Name: &lt;input type="text" name="lname"&gt;&lt;br&gt;&lt;br&gt;
+  &lt;input type="submit" value="Submit"&gt;
+&lt;/form&gt;
+</pre>
+
+<form>
+  First Name: <input type="text" name="fname"><br><br>
+  Last Name: <input type="text" name="lname"><br><br>
+  <input type="submit" value="Submit">
+</form>
+
+<hr>
+
+<h2>🔹 Example 2: Radio Buttons</h2>
+<pre>
+&lt;form&gt;
+  Select Gender: <br>
+  &lt;input type="radio" name="gender" value="male"&gt; Male <br&gt;
+  &lt;input type="radio" name="gender" value="female"&gt; Female <br&gt;
+&lt;/form&gt;
+</pre>
+
+<form>
+  Select Gender: <br>
+  <input type="radio" name="gender" value="male"> Male <br>
+  <input type="radio" name="gender" value="female"> Female <br>
+</form>
+
+<hr>
+
+<h2>🔹 Example 3: Checkboxes</h2>
+<pre>
+&lt;form&gt;
+  Select Hobbies: <br>
+  &lt;input type="checkbox" name="hobby" value="reading"&gt; Reading <br&gt;
+  &lt;input type="checkbox" name="hobby" value="sports"&gt; Sports <br&gt;
+  &lt;input type="checkbox" name="hobby" value="music"&gt; Music <br&gt;
+&lt;/form&gt;
+</pre>
+
+<form>
+  Select Hobbies: <br>
+  <input type="checkbox" name="hobby" value="reading"> Reading <br>
+  <input type="checkbox" name="hobby" value="sports"> Sports <br>
+  <input type="checkbox" name="hobby" value="music"> Music <br>
+</form>
+
+<hr>
+
+<h2>🔹 Example 4: Dropdown List</h2>
+<pre>
+&lt;form&gt;
+  Choose Country: 
+  &lt;select name="country"&gt;
+    &lt;option value="india"&gt;India&lt;/option&gt;
+    &lt;option value="usa"&gt;USA&lt;/option&gt;
+    &lt;option value="uk"&gt;UK&lt;/option&gt;
+  &lt;/select&gt;
+&lt;/form&gt;
+</pre>
+
+<form>
+  Choose Country: 
+  <select name="country">
+    <option value="india">India</option>
+    <option value="usa">USA</option>
+    <option value="uk">UK</option>
+  </select>
+</form>
+
+<hr>
+
+<h2>🔹 Example 5: Textarea</h2>
+<pre>
+&lt;form&gt;
+  Write your message: <br>
+  &lt;textarea name="message" rows="5" cols="40"&gt;&lt;/textarea&gt;
+&lt;/form&gt;
+</pre>
+
+<form>
+  Write your message: <br>
+  <textarea name="message" rows="5" cols="40"></textarea>
+</form>
+
+<hr>
+
+<h2>🔹 Example 6: Complete Contact Form</h2>
+<pre>
+&lt;form action="#" method="post"&gt;
+  Name: &lt;input type="text" name="name" required&gt;&lt;br&gt;&lt;br&gt;
+  Email: &lt;input type="email" name="email" required&gt;&lt;br&gt;&lt;br&gt;
+  Subject: &lt;input type="text" name="subject"&gt;&lt;br&gt;&lt;br&gt;
+  Message: &lt;textarea name="message" rows="5" cols="40"&gt;&lt;/textarea&gt;&lt;br&gt;&lt;br&gt;
+  &lt;input type="submit" value="Send"&gt;
+&lt;/form&gt;
+</pre>
+
+<form action="#" method="post">
+  Name: <input type="text" name="name" required><br><br>
+  Email: <input type="email" name="email" required><br><br>
+  Subject: <input type="text" name="subject"><br><br>
+  Message: <textarea name="message" rows="5" cols="40"></textarea><br><br>
+  <input type="submit" value="Send">
+</form>
+
+<hr>
+
+<h2>📌 Conclusion</h2>
+<p>Forms web ko interactive banate hain. User input deta hai, browser usse server tak bhejta hai, aur fir server us data ko process karke response bhejta hai.</p>
